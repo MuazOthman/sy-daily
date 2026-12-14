@@ -12,7 +12,7 @@ for (const file of fs.readdirSync("src/lambda")) {
     minify: true,
     platform: "node",
     sourcemap: true,
-    target: "node22",
+    target: "node26",
     outdir: `lambda/${functionName}`,
     external: ["aws-sdk", "@aws-sdk/client-s3"],
     logOverride: {
