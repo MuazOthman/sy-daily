@@ -92,7 +92,7 @@ The system uses a modular pipeline where each stage is a separate Lambda functio
 
 ### Prerequisites
 
-- Node.js 22.x
+- Node.js 26.x
 - Yarn
 - Git
 - A way to tunnel your local server to the internet (e.g. [ngrok](https://ngrok.com/))

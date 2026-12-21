@@ -244,7 +244,7 @@ The application requires these environment variables:
 ### Build System
 
 - **TypeScript compilation**: Uses esbuild for fast bundling and minification (configured in `esbuild.config.ts`)
-- **Target**: Node.js 22.x runtime
+- **Target**: Node.js 26.x runtime
 - **Output**: Separate directories for each Lambda function:
   - `lambda/Collect/` - Collection function bundle
   - `lambda/Summarize/` - Summarization function bundle
