@@ -13,7 +13,7 @@ yarn build
 sam build
 
 # Install sharp with Linux binaries using Docker in isolated container
-docker run --rm -v "$(pwd)":/host -w /tmp node:22-slim sh -c '
+docker run --rm -v "$(pwd)":/host -w /tmp node:26-slim sh -c '
   export DEBIAN_FRONTEND=noninteractive &&
   npm init -y && 
   npm install --include=optional sharp@0.34.3 && 

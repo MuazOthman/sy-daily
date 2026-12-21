@@ -4,7 +4,7 @@ Description: A bot that collects news about Syria from a curated list of sources
 
 Globals:
   Function:
-    Runtime: nodejs22.x
+    Runtime: nodejs26.x
     Architectures:
       - arm64
     EventInvokeConfig:
