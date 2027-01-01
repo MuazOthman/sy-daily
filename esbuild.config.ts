@@ -14,7 +14,7 @@ for (const file of fs.readdirSync("src/lambda")) {
     sourcemap: true,
     target: "node26",
     outdir: `lambda/${functionName}`,
-    external: ["aws-sdk", "@aws-sdk/client-s3"],
+    external: ["aws-sdk", "@aws-sdk/client-s3", "sharp"],
     logOverride: {
       "require-resolve-not-external": "silent",
     },
